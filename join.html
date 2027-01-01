@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join | Emmett Running Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Source+Sans+3:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="inner">
+  <header class="site-header">
+    <a class="logo" href="index.html">Emmett Running Club</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="stories.html">Stories &amp; Photos</a></li>
+        <li><a href="join.html" aria-current="page">Join</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="banner">
+      <h1>Join the Club</h1>
+      <p>It's free. Sign up here or just show up.</p>
+    </section>
+
+    <section class="section split top">
+      <div>
+        <img class="photo" src="images/join-us.jpg" alt="Runners welcoming new members">
+        <h2>Your First Run</h2>
+        <ul>
+          <li>Running shoes</li>
+          <li>Water</li>
+          <li>Clothes that fit the weather</li>
+        </ul>
+        <img class="photo" src="images/first-run.jpg" alt="A first run with the club">
+      </div>
+
+      <form id="signup-form">
+        <h2>Sign Up</h2>
+
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" maxlength="100" required>
+
+        <label for="age">Age</label>
+        <input id="age" name="age" type="number" min="13" max="19" required>
+
+        <label for="contact">Your email or phone</label>
+        <input id="contact" name="contact" type="text" maxlength="100" required>
+
+        <label for="guardian">Parent/guardian name</label>
+        <input id="guardian" name="guardian" type="text" maxlength="100" required>
+
+        <label for="guardianPhone">Parent/guardian phone (also emergency contact)</label>
+        <input id="guardianPhone" name="guardianPhone" type="tel" maxlength="30" required>
+
+        <label for="experience">Running experience</label>
+        <select id="experience" name="experience" required>
+          <option value="">Choose one</option>
+          <option>New to running</option>
+          <option>Some running, new to trails</option>
+          <option>Experienced, including trails</option>
+        </select>
+
+        <label class="check">
+          <input type="checkbox" name="permission" value="Yes" required>
+          My parent/guardian says I can join.
+        </label>
+
+        <div class="trap" aria-hidden="true">
+          <label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+        </div>
+
+        <button class="button" type="submit">Sign Me Up</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="index.html">Home</a> · <a href="about.html">About</a> · <a href="schedule.html">Schedule</a> · <a href="events.html">Events</a> · <a href="stories.html">Stories &amp; Photos</a> · <a href="join.html">Join</a></p>
+    <p>Emmett Running Club · Emmett, Idaho · Free to join</p>
+  </footer>
+</body>
+</html>
